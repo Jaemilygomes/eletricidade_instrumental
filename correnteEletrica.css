@@ -1,0 +1,21 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    font-size: 30px;
+}
+header{
+    font-size: 16px;
+}
+nav{
+    text-align: center;
+}
+.perfil1{
+    border-radius: 50%;
+}
+.perfil2{
+    border-radius: 50%;
+}
+.IFRN{
+    display: flex;
+}
